@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gra planszowa — zadania online</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-klient.js"></script>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:12px;color:#1b3a5c;background:#f7f5f0;line-height:1.35}
+.kont{max-width:900px;margin:0 auto}
+h1{font-size:1.4rem;margin:0 0 4px}
+h2{font-size:1.1rem;margin:20px 0 8px;border-bottom:2px solid #1b3a5c;padding-bottom:4px}
+.meta{color:#6b7280;font-size:.85rem;margin-bottom:14px}
+.rules{background:#fff;border:1px solid #ddd;border-radius:6px;padding:14px 18px}
+.rules ol{margin:0;padding-left:20px;font-size:.92rem}
+.rules li{margin-bottom:6px}
+.legend{width:100%;border-collapse:collapse;margin:8px 0;font-size:.85rem}
+.legend th,.legend td{border:1px solid #ccc;padding:5px 8px;text-align:left}
+.legend th{background:#1b3a5c;color:#fff}
+.pyt{background:#fff;border:1px solid #ddd;border-left:4px solid #1b3a5c;border-radius:0 6px 6px 0;padding:12px 14px;margin-bottom:10px}
+.pyt .naglowek{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.pyt .pole{font-weight:700;font-size:1rem}
+.pyt .typ{font-size:.72rem;padding:2px 8px;border-radius:3px;color:#fff;font-weight:700;white-space:nowrap}
+.typ.w{background:#1b3a5c}.typ.p{background:#2e7d32}.typ.r{background:#6a1b9a}.typ.y{background:#c62828}.typ.z{background:#e65100}
+.pyt .q{font-weight:600;margin-bottom:8px}
+.pyt .opt{padding:4px 0 4px 8px;font-size:.92rem}
+.pyt .poprawna{font-weight:700;color:#1b5e20;margin-top:6px}
+.pyt .wyj{font-style:italic;color:#555;font-size:.85rem;margin-top:4px}
+.uwaga{background:#fff8e1;border-left:4px solid #f9a825;padding:10px 14px;border-radius:0 4px 4px 0;font-size:.88rem;margin-bottom:12px;color:#78350f}
+@media(max-width:600px){body{padding:8px}h1{font-size:1.2rem}.pyt{padding:10px}}
+</style>
+</head>
+<body>
+<div class="kont" id="app">Ładowanie...</div>
+<script>
+const RULES = [
+"Gra obejmuje materiał z wybranych lekcji. Wszystkie pytania są zamknięte (A/B/C).",
+"Jedna osoba zostaje prowadzącym. Jej zadaniem jest czytanie pytań, sprawdzanie poprawności odpowiedzi oraz czytanie na głos prawidłowych odpowiedzi.",
+"Wszyscy gracze zaczynają na polu START i mają po 0 punktów.",
+"Gracz rzuca kostką.",
+"Prowadzący czyta pełną treść pytania przypisanego do pola o numerze będącym sumą dotychczasowego numeru pola gracza oraz wyniku rzutu kostką. Czyta również trzy odpowiedzi oznaczone literami A, B i C.",
+"Gracz przesuwa pionek o liczbę pól wynikającą z rzutu kostką tylko wtedy, jeśli poprawnie odpowie na pytanie przypisane do pola, na które ma przesunąć pionek, i wyjaśni, dlaczego odpowiedź jest poprawna.",
+"Prowadzący sprawdza rubrykę „Odpowiedź poprawna” i odczytuje na głos „Wyjaśnienie podręcznikowe”. Wszyscy gracze obowiązkowo słuchają wyjaśnienia.",
+"Punkty przyznaje się tylko za poprawną odpowiedź i poprawne wyjaśnienie: WIEDZA, PRAKTYKA, ROZPOZNAWANIE — 1 punkt; WYZWANIE — 2 punkty; ZDARZENIE — 1 punkt oraz dodatkowy ruch pionka o jedno pole do przodu.",
+"Błędna odpowiedź i/lub jej uzasadnienie niezgodne z wyjaśnieniem podręcznikowym oznacza 0 punktów. Pionek pozostaje na dotychczasowym polu.",
+"Gra kończy się, gdy jeden z graczy zdobędzie 8 punktów albo gdy każdy gracz wykona po 5 kolejek — wtedy wygrywa gracz z największą liczbą punktów. W przypadku remisu rozgrywana jest dogrywka: jedno pytanie z pola WYZWANIE.",
+"Po przekroczeniu pola META niewykorzystana liczba pól przechodzi do nowej kolejki."
+];
+
+const TYPY_NAZWA = {w:"WIEDZA",p:"PRAKTYKA",r:"ROZPOZNAWANIE",y:"WYZWANIE",z:"ZDARZENIE"};
+const TYPY_KOLOR = {w:"#1b3a5c",p:"#2e7d32",r:"#6a1b9a",y:"#c62828",z:"#e65100"};
+
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function litera(idx){return String.fromCharCode(65+idx)}
+
+function budujLegende(pytania){
+  var grupy={w:[],p:[],r:[],y:[],z:[]};
+  pytania.forEach(function(p){
+    var t=p.typ||"w";
+    if(!grupy[t])grupy[t]=[];
+    grupy[t].push(p.pole);
+  });
+  var opisy={
+    w:"Sprawdzenie znajomości pojęć i zasad — 1 punkt",
+    p:"Zastosowanie wiedzy w konkretnej sytuacji — 1 punkt",
+    r:"Rozpoznanie elementu, konstrukcji lub błędu — 1 punkt",
+    y:"Trudniejszy problem, analiza, przekształcenie — 2 punkty",
+    z:"Bonus: 1 punkt + dodatkowy ruch pionka o jedno pole do przodu"
+  };
+  var html='<table class="legend"><thead><tr><th>Typ pola</th><th>Numery pól</th><th>Opis</th></tr></thead><tbody>';
+  ["w","p","r","y","z"].forEach(function(t){
+    if(!grupy[t].length)return;
+    html+='<tr><td><span style="display:inline-block;padding:2px 8px;border-radius:3px;background:'+TYPY_KOLOR[t]+';color:#fff;font-weight:700;font-size:.8rem">'+TYPY_NAZWA[t]+'</span></td>';
+    html+='<td>'+grupy[t].join(", ")+'</td><td>'+opisy[t]+'</td></tr>';
+  });
+  html+='</tbody></table>';
+  return html;
+}
+
+async function czekajNaSb(){
+  if(window.sbGotowy)return;
+  await new Promise(function(r){var n=0;var i=setInterval(function(){n++;if(window.sbGotowy||n>30){clearInterval(i);r()}},100)});
+}
+
+async function start(){
+  await czekajNaSb();
+  if(!window.sb){document.getElementById("app").textContent="Błąd inicjalizacji.";return}
+  var params=new URLSearchParams(location.search);
+  var gameId=params.get("g");
+  if(!gameId){document.getElementById("app").textContent="Brak ID gry w adresie.";return}
+  var o=await window.sb.from("gry").select("*").eq("id",gameId).single();
+  if(o.error||!o.data){
+    document.getElementById("app").innerHTML='<div class="uwaga"><strong>Nie znaleziono gry.</strong> Sprawdź kod QR lub poproś nauczyciela o nowy.</div>';
+    return;
+  }
+  renderujGre(o.data);
+}
+
+function renderujGre(gra){
+  var pytania=gra.pytania||[];
+  var html='';
+  html+='<h1>'+esc(gra.nazwa||"Gra planszowa")+'</h1>';
+  html+='<div class="meta">Liczba zadań: '+pytania.length+' · Plansza: '+gra.plansza+' pól</div>';
+
+  if(gra.plansza>pytania.length){
+    html+='<div class="uwaga"><strong>Uwaga:</strong> plansza ma '+gra.plansza+' pól, a zadań jest '+pytania.length+'. Pola powyżej '+pytania.length+' są nieużywane — jeśli na nie trafisz, rzuć kostką ponownie.</div>';
+  }else if(gra.plansza<pytania.length){
+    html+='<div class="uwaga"><strong>Uwaga:</strong> plansza ma '+gra.plansza+' pól, a zadań jest '+pytania.length+'. Zadania powyżej '+gra.plansza+' są nieużywane.</div>';
+  }
+
+  html+='<h2>Regulamin</h2><div class="rules"><ol>';
+  RULES.forEach(function(r){html+='<li>'+esc(r)+'</li>'});
+  html+='</ol></div>';
+
+  html+='<h2>Typy pól</h2>'+budujLegende(pytania);
+
+  html+='<h2>Zadania</h2>';
+  pytania.forEach(function(p){
+    var typ=p.typ||"w";
+    html+='<div class="pyt">';
+    html+='<div class="naglowek"><span class="pole">Pole '+p.pole+'</span><span class="typ '+typ+'">'+TYPY_NAZWA[typ]+'</span></div>';
+    html+='<div class="q">'+esc(p.q)+'</div>';
+    (p.opcje||[]).forEach(function(opt,i){
+      html+='<div class="opt"><b>'+litera(i)+')</b> '+esc(opt)+'</div>';
+    });
+    html+='<div class="poprawna">Odpowiedź poprawna: '+litera(p.poprawna)+'</div>';
+    if(p.wyjasnienie)html+='<div class="wyj">'+esc(p.wyjasnienie)+'</div>';
+    html+='</div>';
+  });
+
+  document.getElementById("app").innerHTML=html;
+  document.title=(gra.nazwa||"Gra")+" — zadania";
+}
+
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
+</script>
+</body>
+</html>
