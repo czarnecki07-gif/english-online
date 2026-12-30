@@ -1888,8 +1888,7 @@ function typPola(pozycja0){
   return SEKWENCJA_TYPOW[pozycja0 % 5];
 }
 
-function preparePytanieDoGry(q, poleIdx, pattern){
-  var typ = typPola(poleIdx);
+function preparePytanieDoGry(q, poleIdx, pattern, typPola){
   var poprawnaIdx = q.poprawna;
   var poprawnaTekst = q.opcje[poprawnaIdx];
   var wrongOptions = q.opcje.filter(function(_, i){ return i !== poprawnaIdx; });
@@ -1904,12 +1903,21 @@ function preparePytanieDoGry(q, poleIdx, pattern){
   }
   return {
     pole: poleIdx + 1,
-    typ: typ,
+    typ: typPola,
     q: q.q,
     opcje: newOpcje,
     poprawna: targetIdx,
     wyjasnienie: q.wyjasnienie
   };
+}
+
+function grupujPoTypie(pula){
+  var grupy = {w:[], p:[], r:[], y:[], z:[]};
+  pula.forEach(function(q){
+    var t = q.typ;
+    if(grupy[t]) grupy[t].push(q);
+  });
+  return grupy;
 }
 
 async function generujGre(){
@@ -1921,16 +1929,34 @@ async function generujGre(){
   if(!zazn.length){ alert("Zaznacz lekcje."); return; }
   var pula = [];
   zazn.forEach(function(id){ lekcje[id].test.forEach(function(q){ pula.push(q); }); });
-  if(pula.length < liczbaPol){
-    alert("Za mało pytań (dostępne: " + pula.length + ", potrzebne: " + liczbaPol + "). Zaznacz więcej lekcji lub wybierz mniejszą planszę.");
+
+  var grupy = grupujPoTypie(pula);
+  var typy = ["w","p","r","y","z"];
+  var nazwyTypow = {w:"WIEDZA", p:"PRAKTYKA", r:"ROZPOZNAWANIE", y:"WYZWANIE", z:"ZDARZENIE"};
+  var naTyp = Math.floor(liczbaPol / 5);
+  var braki = [];
+  typy.forEach(function(t){
+    if(grupy[t].length < naTyp){
+      braki.push(nazwyTypow[t] + ": brakuje " + (naTyp - grupy[t].length) + " (jest " + grupy[t].length + ", potrzeba " + naTyp + ")");
+    }
+  });
+  if(braki.length){
+    alert("Za mało pytań niektórych typów dla planszy " + liczbaPol + " pól (potrzeba " + naTyp + " każdego typu):\n\n" + braki.join("\n") + "\n\nZaznacz więcej lekcji lub wybierz mniejszą planszę.");
     return;
   }
-  var wybrane = shuffle(pula).slice(0, liczbaPol);
+
   var pattern = generujWzorzecOdpowiedzi(liczbaPol);
   if(!pattern){ alert("Nie udało się wygenerować wzorca odpowiedzi. Spróbuj ponownie."); return; }
+
+  var wybranePoTypie = {};
+  typy.forEach(function(t){ wybranePoTypie[t] = shuffle(grupy[t]).slice(0, naTyp); });
+
   var pytaniaGry = [];
-  for(var i = 0; i < wybrane.length; i++){
-    pytaniaGry.push(preparePytanieDoGry(wybrane[i], i, pattern));
+  for(var i = 0; i < liczbaPol; i++){
+    var typPola = typy[i % 5];
+    var q = wybranePoTypie[typPola].pop();
+    if(!q){ alert("Błąd: brak pytania typu " + nazwyTypow[typPola] + " dla pola " + (i+1)); return; }
+    pytaniaGry.push(preparePytanieDoGry(q, i, pattern, typPola));
   }
 
   var btn = document.getElementById("gGenerujBtn");
@@ -1983,7 +2009,6 @@ async function generujGre(){
 
   odswiezGry();
 }
-
 async function odswiezGry(){
   var kont = document.getElementById("gListaGier");
   if(!kont) return;
