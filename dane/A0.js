@@ -164,7 +164,7 @@ window.LESSON_DATA["A0-2"] = {
     <h3>1. Obrazek</h3>
     <table>
       <tr><th>Obraz</th><th>Angielski</th><th>Wymowa</th><th>Po polsku</th></tr>
-      <tr><td><img src="img/a0/a0-02-dice.jpg" alt="dice" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">dice</span></td><td>dajs</td><td>kostka do gry</td></tr>
+      <tr><td><img src="img/a0/a0-02-dice.jpg" alt="dice" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">dice</span></td><td>dajs</td><td>kostka do gry</td></tr>
     </table>
 
     <h3>2. Liczby od 0 do 10</h3>
@@ -223,7 +223,7 @@ window.LESSON_DATA["A0-2"] = {
       <tr><th>Niepoprawnie</th><th>Poprawnie</th><th>Dlaczego</th></tr>
       <tr><td><span class="en">I have 10 years.</span></td><td><span class="en">I am 10.</span></td><td>Wiek wyrażamy przez „to be”, nie przez „have”.</td></tr>
       <tr><td><span class="en">fiveteen</span></td><td><span class="en">fifteen</span></td><td>15 to fifteen, nie „fiveteen”.</td></tr>
-      <tr><td><span class="en">to</span> zamiast <span class="en">two</span></td><td><span class="en">two</span></td><td>„Two” to liczba 2, a „to” to „do” (np. go to school).</td></tr>
+      <tr><td><span class="en">to</span> zamiast <span class="en">two</span></td><td><span class="en">two</span></td><td>„Two” to liczba 2, a „to” znaczy „do”.</td></tr>
     </table>
 
     <h3>8. Podsumowanie</h3>
@@ -304,10 +304,10 @@ window.LESSON_DATA["A0-3"] = {
     <h3>1. Powitania — zależnie od pory dnia</h3>
     <table>
       <tr><th>Obraz</th><th>Powitanie</th><th>Kiedy</th><th>Po polsku</th></tr>
-      <tr><td><img src="img/a0/a0-03-morning.jpg" alt="morning" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">Good morning</span></td><td>rano, do 12:00</td><td>Dzień dobry</td></tr>
-      <tr><td><img src="img/a0/a0-03-afternoon.jpg" alt="afternoon" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">Good afternoon</span></td><td>po południu, 12:00–18:00</td><td>Dzień dobry</td></tr>
-      <tr><td><img src="img/a0/a0-03-evening.jpg" alt="evening" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">Good evening</span></td><td>wieczorem, po 18:00</td><td>Dobry wieczór</td></tr>
-      <tr><td><img src="img/a0/a0-03-night.jpg" alt="night" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">Good night</span></td><td>na pożegnanie przed snem</td><td>Dobranoc</td></tr>
+      <tr><td><img src="img/a0/a0-03-morning.jpg" alt="morning" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good morning</span></td><td>rano, do 12:00</td><td>Dzień dobry</td></tr>
+      <tr><td><img src="img/a0/a0-03-afternoon.jpg" alt="afternoon" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good afternoon</span></td><td>po południu, 12:00–18:00</td><td>Dzień dobry</td></tr>
+      <tr><td><img src="img/a0/a0-03-evening.jpg" alt="evening" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good evening</span></td><td>wieczorem, po 18:00</td><td>Dobry wieczór</td></tr>
+      <tr><td><img src="img/a0/a0-03-night.jpg" alt="night" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good night</span></td><td>na pożegnanie przed snem</td><td>Dobranoc</td></tr>
     </table>
     <p>Inne powitania: <span class="en">Hello</span> = witaj (o każdej porze), <span class="en">Hi</span> = cześć (potocznie).</p>
 
@@ -434,7 +434,7 @@ window.LESSON_DATA["A0-4"] = {
     <h3>1. Jak się przedstawić</h3>
     <table>
       <tr><th>Obraz</th><th>Zdanie</th><th>Po polsku</th></tr>
-      <tr><td><img src="img/a0/a0-04-handshake.jpg" alt="handshake" style="height:76px;width:auto;border-radius:4px"></td><td><span class="en">Nice to meet you.</span></td><td>Miło mi Cię poznać.</td></tr>
+      <tr><td><img src="img/a0/a0-04-handshake.jpg" alt="handshake" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Nice to meet you.</span></td><td>Miło mi Cię poznać.</td></tr>
     </table>
     <p>Inne sposoby: <span class="en">My name is Anna.</span> = Mam na imię Anna. <span class="en">I am Anna.</span> = Jestem Anna.</p>
     <p>„Nice to meet you” mówimy wtedy, gdy kogoś poznajemy — pierwszy raz.</p>
@@ -443,11 +443,12 @@ window.LESSON_DATA["A0-4"] = {
     <table>
       <tr><th>Pytanie</th><th>Po polsku</th><th>Odpowiedź</th></tr>
       <tr><td><span class="en">What is your name?</span></td><td>Jak masz na imię?</td><td><span class="en">My name is Anna.</span></td></tr>
-      <tr><td><span class="en">What is your surname?</span></td><td>Jak masz na nazwisko?</td><td><span class="en">It is Nowak.</span></td></tr>
+      <tr><td><span class="en">What is your surname?</span></td><td>Jak masz na nazwisko?</td><td><span class="en">My surname is Nowak.</span></td></tr>
       <tr><td><span class="en">Where are you from?</span></td><td>Skąd jesteś?</td><td><span class="en">I am from Poland.</span></td></tr>
       <tr><td><span class="en">Where do you live?</span></td><td>Gdzie mieszkasz?</td><td><span class="en">I live in Kraków.</span></td></tr>
       <tr><td><span class="en">How old are you?</span></td><td>Ile masz lat?</td><td><span class="en">I am twelve.</span></td></tr>
     </table>
+    <p>Uwaga: „surname” to nazwisko po brytyjsku. W Ameryce mówi się <span class="en">last name</span> albo <span class="en">family name</span>.</p>
 
     <h3>3. Skróty — jak je zapisać</h3>
     <table>
@@ -523,7 +524,7 @@ window.LESSON_DATA["A0-4"] = {
 
     { typ: "p", q: "Jak powiesz „Mam na imię Anna”?", opcje: ["I have Anna.", "My name is Anna.", "I am name Anna.", "Name my Anna."], poprawna: 1, wyjasnienie: "Po angielsku mówimy My name is Anna. albo I am Anna. — nie „I have Anna”." },
     { typ: "p", q: "Jak zapytać „Gdzie mieszkasz?”", opcje: ["Where are you from?", "Where do you live?", "How old are you?", "What is your name?"], poprawna: 1, wyjasnienie: "Where do you live? = Gdzie mieszkasz? Odpowiedź: I live in Kraków." },
-    { typ: "p", q: "Jak zapytać kogoś o nazwisko?", opcje: ["What is your name?", "What is your surname?", "How old are you?", "Where do you live?"], poprawna: 1, wyjasnienie: "What is your surname? = Jak masz na nazwisko? „Surname” to nazwisko, a „name” to imię." },
+    { typ: "p", q: "Jak zapytać kogoś o nazwisko?", opcje: ["What is your name?", "What is your surname?", "How old are you?", "Where do you live?"], poprawna: 1, wyjasnienie: "What is your surname? = Jak masz na nazwisko? „Surname” to nazwisko, a „name” to imię. W Ameryce mówi się też „last name”." },
 
     { typ: "r", q: "Które zdanie jest poprawne?", opcje: ["I am from Poland.", "I from Poland am.", "I am Poland from.", "I from Poland."], poprawna: 0, wyjasnienie: "Poprawna kolejność słów: I am from Poland. = Jestem z Polski." },
     { typ: "r", q: "Który dialog jest poprawny?", opcje: ["— What is your name? — I am fine.", "— What is your name? — My name is Anna.", "— What is your name? — I am from Poland.", "— What is your name? — Yes, I do."], poprawna: 1, wyjasnienie: "Na pytanie o imię odpowiadamy My name is Anna. albo I am Anna." },
