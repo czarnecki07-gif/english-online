@@ -20,33 +20,33 @@ window.LESSON_DATA["A0-1"] = {
     <h3>2. Alfabet od A do Z</h3>
     <p>Wymowa zapisana polskimi literami jest tylko przybliżona. Kliknij literę albo przykład, żeby usłyszeć wymowę.</p>
     <table>
-      <tr><th>Litera</th><th>Wymowa</th><th>Przykład</th><th>Po polsku</th></tr>
-      <tr><td><span class="en">A a</span></td><td>ej</td><td><span class="en">apple</span></td><td>jabłko</td></tr>
-      <tr><td><span class="en">B b</span></td><td>bi</td><td><span class="en">banana</span></td><td>banan</td></tr>
-      <tr><td><span class="en">C c</span></td><td>si</td><td><span class="en">cat</span></td><td>kot</td></tr>
-      <tr><td><span class="en">D d</span></td><td>di</td><td><span class="en">dog</span></td><td>pies</td></tr>
-      <tr><td><span class="en">E e</span></td><td>i</td><td><span class="en">egg</span></td><td>jajko</td></tr>
-      <tr><td><span class="en">F f</span></td><td>ef</td><td><span class="en">fish</span></td><td>ryba</td></tr>
-      <tr><td><span class="en">G g</span></td><td>dżi</td><td><span class="en">girl</span></td><td>dziewczynka</td></tr>
-      <tr><td><span class="en">H h</span></td><td>ejcz</td><td><span class="en">house</span></td><td>dom</td></tr>
-      <tr><td><span class="en">I i</span></td><td>aj</td><td><span class="en">ice</span></td><td>lód</td></tr>
-      <tr><td><span class="en">J j</span></td><td>dżej</td><td><span class="en">juice</span></td><td>sok</td></tr>
-      <tr><td><span class="en">K k</span></td><td>kej</td><td><span class="en">key</span></td><td>klucz</td></tr>
-      <tr><td><span class="en">L l</span></td><td>el</td><td><span class="en">lion</span></td><td>lew</td></tr>
-      <tr><td><span class="en">M m</span></td><td>em</td><td><span class="en">mother</span></td><td>mama</td></tr>
-      <tr><td><span class="en">N n</span></td><td>en</td><td><span class="en">nose</span></td><td>nos</td></tr>
-      <tr><td><span class="en">O o</span></td><td>oł</td><td><span class="en">orange</span></td><td>pomarańcza</td></tr>
-      <tr><td><span class="en">P p</span></td><td>pi</td><td><span class="en">pizza</span></td><td>pizza</td></tr>
-      <tr><td><span class="en">Q q</span></td><td>kju</td><td><span class="en">queen</span></td><td>królowa</td></tr>
-      <tr><td><span class="en">R r</span></td><td>ar</td><td><span class="en">rabbit</span></td><td>królik</td></tr>
-      <tr><td><span class="en">S s</span></td><td>es</td><td><span class="en">sun</span></td><td>słońce</td></tr>
-      <tr><td><span class="en">T t</span></td><td>ti</td><td><span class="en">table</span></td><td>stół</td></tr>
-      <tr><td><span class="en">U u</span></td><td>ju</td><td><span class="en">umbrella</span></td><td>parasol</td></tr>
-      <tr><td><span class="en">V v</span></td><td>wi</td><td><span class="en">van</span></td><td>van</td></tr>
-      <tr><td><span class="en">W w</span></td><td>dabl-ju</td><td><span class="en">window</span></td><td>okno</td></tr>
-      <tr><td><span class="en">X x</span></td><td>eks</td><td><span class="en">box</span></td><td>pudełko</td></tr>
-      <tr><td><span class="en">Y y</span></td><td>łaj</td><td><span class="en">yellow</span></td><td>żółty</td></tr>
-      <tr><td><span class="en">Z z</span></td><td>zed</td><td><span class="en">zebra</span></td><td>zebra</td></tr>
+      <tr><th>Obraz</th><th>Litera</th><th>Wymowa</th><th>Przykład</th><th>Po polsku</th></tr>
+      <tr><td><img src="img/a0/a0-08-apple.jpg" alt="apple" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">A a</span></td><td>ej</td><td><span class="en">apple</span></td><td>jabłko</td></tr>
+      <tr><td><img src="img/a0/a0-08-banana.jpg" alt="banana" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">B b</span></td><td>bi</td><td><span class="en">banana</span></td><td>banan</td></tr>
+      <tr><td><img src="img/a0/a0-11-cat.jpg" alt="cat" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">C c</span></td><td>si</td><td><span class="en">cat</span></td><td>kot</td></tr>
+      <tr><td><img src="img/a0/a0-11-dog.jpg" alt="dog" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">D d</span></td><td>di</td><td><span class="en">dog</span></td><td>pies</td></tr>
+      <tr><td><img src="img/a0/a0-08-egg.jpg" alt="egg" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">E e</span></td><td>i</td><td><span class="en">egg</span></td><td>jajko</td></tr>
+      <tr><td><img src="img/a0/a0-08-fish.jpg" alt="fish" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">F f</span></td><td>ef</td><td><span class="en">fish</span></td><td>ryba</td></tr>
+      <tr><td><img src="img/a0/a0-01-girl.jpg" alt="girl" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">G g</span></td><td>dżi</td><td><span class="en">girl</span></td><td>dziewczynka</td></tr>
+      <tr><td><img src="img/a0/a0-10-house.jpg" alt="house" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">H h</span></td><td>ejcz</td><td><span class="en">house</span></td><td>dom</td></tr>
+      <tr><td><img src="img/a0/a0-01-ice.jpg" alt="ice" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">I i</span></td><td>aj</td><td><span class="en">ice</span></td><td>lód</td></tr>
+      <tr><td><img src="img/a0/a0-08-juice.jpg" alt="juice" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">J j</span></td><td>dżej</td><td><span class="en">juice</span></td><td>sok</td></tr>
+      <tr><td><img src="img/a0/a0-01-key.jpg" alt="key" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">K k</span></td><td>kej</td><td><span class="en">key</span></td><td>klucz</td></tr>
+      <tr><td><img src="img/a0/a0-11-lion.jpg" alt="lion" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">L l</span></td><td>el</td><td><span class="en">lion</span></td><td>lew</td></tr>
+      <tr><td><img src="img/a0/a0-06-mother.jpg" alt="mother" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">M m</span></td><td>em</td><td><span class="en">mother</span></td><td>mama</td></tr>
+      <tr><td><img src="img/a0/a0-07-nose.jpg" alt="nose" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">N n</span></td><td>en</td><td><span class="en">nose</span></td><td>nos</td></tr>
+      <tr><td><img src="img/a0/a0-08-orange.jpg" alt="orange" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">O o</span></td><td>oł</td><td><span class="en">orange</span></td><td>pomarańcza</td></tr>
+      <tr><td><img src="img/a0/a0-08-pizza.jpg" alt="pizza" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">P p</span></td><td>pi</td><td><span class="en">pizza</span></td><td>pizza</td></tr>
+      <tr><td><img src="img/a0/a0-01-queen.jpg" alt="queen" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Q q</span></td><td>kju</td><td><span class="en">queen</span></td><td>królowa</td></tr>
+      <tr><td><img src="img/a0/a0-11-rabbit.jpg" alt="rabbit" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">R r</span></td><td>ar</td><td><span class="en">rabbit</span></td><td>królik</td></tr>
+      <tr><td><img src="img/a0/a0-01-sun.jpg" alt="sun" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">S s</span></td><td>es</td><td><span class="en">sun</span></td><td>słońce</td></tr>
+      <tr><td><img src="img/a0/a0-10-table.jpg" alt="table" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">T t</span></td><td>ti</td><td><span class="en">table</span></td><td>stół</td></tr>
+      <tr><td><img src="img/a0/a0-01-umbrella.jpg" alt="umbrella" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">U u</span></td><td>ju</td><td><span class="en">umbrella</span></td><td>parasol</td></tr>
+      <tr><td><img src="img/a0/a0-01-van.jpg" alt="van" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">V v</span></td><td>wi</td><td><span class="en">van</span></td><td>van</td></tr>
+      <tr><td><img src="img/a0/a0-10-window.jpg" alt="window" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">W w</span></td><td>dabl-ju</td><td><span class="en">window</span></td><td>okno</td></tr>
+      <tr><td><img src="img/a0/a0-01-box.jpg" alt="box" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">X x</span></td><td>eks</td><td><span class="en">box</span></td><td>pudełko</td></tr>
+      <tr><td><img src="img/a0/a0-01-yellow.jpg" alt="yellow" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Y y</span></td><td>łaj</td><td><span class="en">yellow</span></td><td>żółty</td></tr>
+      <tr><td><img src="img/a0/a0-01-zebra.jpg" alt="zebra" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Z z</span></td><td>zed</td><td><span class="en">zebra</span></td><td>zebra</td></tr>
     </table>
 
     <h3>3. Samogłoski i spółgłoski</h3>
@@ -161,9 +161,10 @@ window.LESSON_DATA["A0-2"] = {
       <li>policzysz proste działania po angielsku.</li>
     </ul>
 
-    <h3>1. Obrazek</h3>
+    <h3>1. Obrazki</h3>
     <table>
       <tr><th>Obraz</th><th>Angielski</th><th>Wymowa</th><th>Po polsku</th></tr>
+      <tr><td><img src="img/a0/a0-02-numbers.jpg" alt="numbers" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">numbers</span></td><td>nambes</td><td>liczby</td></tr>
       <tr><td><img src="img/a0/a0-02-dice.jpg" alt="dice" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">dice</span></td><td>dajs</td><td>kostka do gry</td></tr>
     </table>
 
@@ -309,9 +310,19 @@ window.LESSON_DATA["A0-3"] = {
       <tr><td><img src="img/a0/a0-03-evening.jpg" alt="evening" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good evening</span></td><td>wieczorem, po 18:00</td><td>Dobry wieczór</td></tr>
       <tr><td><img src="img/a0/a0-03-night.jpg" alt="night" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Good night</span></td><td>na pożegnanie przed snem</td><td>Dobranoc</td></tr>
     </table>
-    <p>Inne powitania: <span class="en">Hello</span> = witaj (o każdej porze), <span class="en">Hi</span> = cześć (potocznie).</p>
 
-    <h3>2. Pożegnania</h3>
+    <h3>2. Obrazki: powitania i uprzejme słowa</h3>
+    <table>
+      <tr><th>Obraz</th><th>Angielski</th><th>Po polsku</th></tr>
+      <tr><td><img src="img/a0/a0-03-hello.jpg" alt="hello" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Hello</span></td><td>Witaj, cześć</td></tr>
+      <tr><td><img src="img/a0/a0-03-goodbye.jpg" alt="goodbye" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Goodbye</span></td><td>Do widzenia</td></tr>
+      <tr><td><img src="img/a0/a0-03-how-are-you.jpg" alt="how are you" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">How are you?</span></td><td>Jak się masz?</td></tr>
+      <tr><td><img src="img/a0/a0-03-thank-you.jpg" alt="thank you" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Thank you</span></td><td>Dziękuję</td></tr>
+      <tr><td><img src="img/a0/a0-03-sorry.jpg" alt="sorry" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Sorry</span></td><td>Przepraszam</td></tr>
+      <tr><td><img src="img/a0/a0-03-please.jpg" alt="please" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Please</span></td><td>Proszę</td></tr>
+    </table>
+
+    <h3>3. Pożegnania</h3>
     <table>
       <tr><th>Angielski</th><th>Po polsku</th></tr>
       <tr><td><span class="en">Goodbye</span></td><td>Do widzenia</td></tr>
@@ -321,26 +332,22 @@ window.LESSON_DATA["A0-3"] = {
       <tr><td><span class="en">Good night</span></td><td>Dobranoc</td></tr>
     </table>
 
-    <h3>3. „Jak się masz?” — pytanie i odpowiedź</h3>
+    <h3>4. „Jak się masz?” — odpowiedzi</h3>
     <table>
       <tr><th>Angielski</th><th>Po polsku</th></tr>
-      <tr><td><span class="en">How are you?</span></td><td>Jak się masz?</td></tr>
       <tr><td><span class="en">I am fine, thank you.</span></td><td>Mam się dobrze, dziękuję.</td></tr>
       <tr><td><span class="en">Not bad.</span></td><td>Nieźle.</td></tr>
       <tr><td><span class="en">I am OK.</span></td><td>Jest OK.</td></tr>
     </table>
 
-    <h3>4. Uprzejme słowa</h3>
+    <h3>5. Jeszcze dwa uprzejme słowa</h3>
     <table>
       <tr><th>Angielski</th><th>Po polsku</th></tr>
-      <tr><td><span class="en">Please</span></td><td>Proszę</td></tr>
-      <tr><td><span class="en">Thank you</span></td><td>Dziękuję</td></tr>
       <tr><td><span class="en">You're welcome</span></td><td>Nie ma za co</td></tr>
-      <tr><td><span class="en">Sorry</span></td><td>Przepraszam</td></tr>
       <tr><td><span class="en">Excuse me</span></td><td>Przepraszam (żeby zwrócić uwagę)</td></tr>
     </table>
 
-    <h3>5. Dialog — krok po kroku</h3>
+    <h3>6. Dialog — krok po kroku</h3>
     <table>
       <tr><th>Osoba A</th><th>Osoba B</th></tr>
       <tr><td><span class="en">Good morning!</span></td><td><span class="en">Good morning!</span></td></tr>
@@ -348,7 +355,7 @@ window.LESSON_DATA["A0-3"] = {
       <tr><td><span class="en">See you tomorrow!</span></td><td><span class="en">Goodbye!</span></td></tr>
     </table>
 
-    <h3>6. Najczęstsze błędy</h3>
+    <h3>7. Najczęstsze błędy</h3>
     <table>
       <tr><th>Niepoprawnie</th><th>Poprawnie</th><th>Dlaczego</th></tr>
       <tr><td><span class="en">Good evening</span> na dobranoc</td><td><span class="en">Good night</span></td><td>„Good evening” to powitanie wieczorem, a „Good night” to pożegnanie przed snem.</td></tr>
@@ -356,7 +363,7 @@ window.LESSON_DATA["A0-3"] = {
       <tr><td><span class="en">I am fine, thanks you.</span></td><td><span class="en">I am fine, thank you.</span></td><td>Mówimy „thank you”, nie „thanks you”.</td></tr>
     </table>
 
-    <h3>7. Podsumowanie</h3>
+    <h3>8. Podsumowanie</h3>
     <ul>
       <li>Good morning – rano, Good afternoon – po południu, Good evening – wieczorem.</li>
       <li>Good night = dobranoc, tylko na pożegnanie przed snem.</li>
@@ -364,7 +371,7 @@ window.LESSON_DATA["A0-3"] = {
       <li>Thank you – You're welcome.</li>
     </ul>
 
-    <h3>8. Sprawdź się sam</h3>
+    <h3>9. Sprawdź się sam</h3>
     <p>Napisz odpowiedzi na kartce, a potem sprawdź.</p>
     <ul>
       <li>Jak powiesz „dobry wieczór”?</li>
@@ -439,7 +446,16 @@ window.LESSON_DATA["A0-4"] = {
     <p>Inne sposoby: <span class="en">My name is Anna.</span> = Mam na imię Anna. <span class="en">I am Anna.</span> = Jestem Anna.</p>
     <p>„Nice to meet you” mówimy wtedy, gdy kogoś poznajemy — pierwszy raz.</p>
 
-    <h3>2. Pięć pytań o drugą osobę</h3>
+    <h3>2. Obrazki: cztery pytania</h3>
+    <table>
+      <tr><th>Obraz</th><th>Pytanie</th><th>Po polsku</th></tr>
+      <tr><td><img src="img/a0/a0-04-my-name-is.jpg" alt="my name is" style="height:112px;width:22%;max-width:100%;border-radius:4px;width:auto"></td><td><span class="en">My name is Anna.</span></td><td>Mam na imię Anna.</td></tr>
+      <tr><td><img src="img/a0/a0-04-where-are-you-from.jpg" alt="where are you from" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Where are you from?</span></td><td>Skąd jesteś?</td></tr>
+      <tr><td><img src="img/a0/a0-04-where-do-you-live.jpg" alt="where do you live" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">Where do you live?</span></td><td>Gdzie mieszkasz?</td></tr>
+      <tr><td><img src="img/a0/a0-04-how-old-are-you.jpg" alt="how old are you" style="height:112px;width:auto;max-width:100%;border-radius:4px"></td><td><span class="en">How old are you?</span></td><td>Ile masz lat?</td></tr>
+    </table>
+
+    <h3>3. Pięć pytań o drugą osobę</h3>
     <table>
       <tr><th>Pytanie</th><th>Po polsku</th><th>Odpowiedź</th></tr>
       <tr><td><span class="en">What is your name?</span></td><td>Jak masz na imię?</td><td><span class="en">My name is Anna.</span></td></tr>
@@ -450,7 +466,7 @@ window.LESSON_DATA["A0-4"] = {
     </table>
     <p>Uwaga: „surname” to nazwisko po brytyjsku. W Ameryce mówi się <span class="en">last name</span> albo <span class="en">family name</span>.</p>
 
-    <h3>3. Skróty — jak je zapisać</h3>
+    <h3>4. Skróty — jak je zapisać</h3>
     <table>
       <tr><th>Pełna forma</th><th>Skrót</th></tr>
       <tr><td><span class="en">I am</span></td><td><span class="en">I'm</span></td></tr>
@@ -460,7 +476,7 @@ window.LESSON_DATA["A0-4"] = {
     </table>
     <p>Apostrof zastępuje pominiętą literę: I am → I'm.</p>
 
-    <h3>4. Skąd jesteś, gdzie mieszkasz</h3>
+    <h3>5. Skąd jesteś, gdzie mieszkasz</h3>
     <table>
       <tr><th>Angielski</th><th>Po polsku</th></tr>
       <tr><td><span class="en">I am from Poland.</span></td><td>Jestem z Polski.</td></tr>
@@ -470,7 +486,7 @@ window.LESSON_DATA["A0-4"] = {
     </table>
     <p>„from” = skąd, „live in” = mieszkać w.</p>
 
-    <h3>5. Najczęstsze błędy</h3>
+    <h3>6. Najczęstsze błędy</h3>
     <table>
       <tr><th>Niepoprawnie</th><th>Poprawnie</th><th>Dlaczego</th></tr>
       <tr><td><span class="en">I have Anna.</span></td><td><span class="en">My name is Anna.</span> albo <span class="en">I am Anna.</span></td><td>O imieniu nie mówimy „I have”.</td></tr>
@@ -479,7 +495,7 @@ window.LESSON_DATA["A0-4"] = {
       <tr><td><span class="en">How old you are?</span></td><td><span class="en">How old are you?</span></td><td>W pytaniu „are” stoi przed „you”.</td></tr>
     </table>
 
-    <h3>6. Podsumowanie</h3>
+    <h3>7. Podsumowanie</h3>
     <ul>
       <li>Przedstawienie: My name is… albo I am…</li>
       <li>Pytanie o imię: What is your name? Pytanie o nazwisko: What is your surname?</li>
@@ -488,7 +504,7 @@ window.LESSON_DATA["A0-4"] = {
       <li>Skróty: I'm, you're, what's, my name's.</li>
     </ul>
 
-    <h3>7. Sprawdź się sam</h3>
+    <h3>8. Sprawdź się sam</h3>
     <p>Napisz odpowiedzi na kartce, a potem sprawdź.</p>
     <ul>
       <li>Jak zapytać kogoś o imię?</li>
