@@ -18,10 +18,10 @@ window.LESSON_DATA["G1TEST"] = {
     <p>Present Simple mówi o tym, co robimy <b>regularnie</b>, i o tym, co jest <b>zawsze prawdą</b>. Nie mówi o tym, co dzieje się w tej chwili.</p>
     <table>
       <tr><th>Kiedy używamy</th><th>Przykład</th><th>Tłumaczenie</th></tr>
-      <tr><td>codzienna rutyna</td><td class="en">I get up at seven.</td><td>Wstaję o siódmej.</td></tr>
-      <tr><td>nawyk, zwyczaj</td><td class="en">She drinks coffee every morning.</td><td>Ona pije kawę każdego ranka.</td></tr>
-      <tr><td>fakt, prawo natury</td><td class="en">Water boils at 100°C.</td><td>Woda wrze w 100°C.</td></tr>
-      <tr><td>rozkład, plan</td><td class="en">The train leaves at 7:30.</td><td>Pociąg odjeżdża o 7:30.</td></tr>
+      <tr><td>codzienna rutyna</td><td><span class="en">I get up at seven.</span></td><td>Wstaję o siódmej.</td></tr>
+      <tr><td>nawyk, zwyczaj</td><td><span class="en">She drinks coffee every morning.</span></td><td>Ona pije kawę każdego ranka.</td></tr>
+      <tr><td>fakt, prawo natury</td><td><span class="en">Water boils at 100°C.</span></td><td>Woda wrze w 100°C.</td></tr>
+      <tr><td>rozkład, plan</td><td><span class="en">The train leaves at 7:30.</span></td><td>Pociąg odjeżdża o 7:30.</td></tr>
     </table>
     <div class="hint-box"><b>Jak rozpoznać Present Simple?</b> Jeśli do polskiego zdania możesz dopisać „codziennie”, „zawsze” albo „zwykle” i zdanie nadal ma sens, to mówisz o rutynie — użyj Present Simple.</div>
 
@@ -29,8 +29,8 @@ window.LESSON_DATA["G1TEST"] = {
     <p>To najważniejsza rzecz w tej lekcji. Czasownik ma końcówkę <b>-s</b> tylko wtedy, gdy osoba należy do drugiej grupy.</p>
     <table>
       <tr><th>Osoba</th><th>Końcówka</th><th>Przykład</th><th>Tłumaczenie</th></tr>
-      <tr><td class="en">I / you / we / they</td><td>brak końcówki</td><td class="en">I work in a shop.</td><td>Pracuję w sklepie.</td></tr>
-      <tr><td class="en">he / she / it</td><td><b>-s</b></td><td class="en">He works in a bank.</td><td>On pracuje w banku.</td></tr>
+      <tr><td><span class="en">I / you / we / they</span></td><td>brak końcówki</td><td><span class="en">I work in a shop.</span></td><td>Pracuję w sklepie.</td></tr>
+      <tr><td><span class="en">he / she / it</span></td><td><b>-s</b></td><td><span class="en">He works in a bank.</span></td><td>On pracuje w banku.</td></tr>
     </table>
     <p>Uwaga: „my sister” to <b>she</b>, „my brother” to <b>he</b>, a „my dog” to <b>it</b>. Nie patrz na słowo, patrz na osobę.</p>
 
@@ -38,30 +38,30 @@ window.LESSON_DATA["G1TEST"] = {
     <p>Zdanie twierdzące budujemy w trzech krokach: wybierz osobę, wybierz formę czasownika, wstaw czasownik po osobie.</p>
     <table>
       <tr><th>Osoba</th><th>Forma czasownika</th><th>Przykład</th><th>Tłumaczenie</th></tr>
-      <tr><td class="en">I</td><td class="en">work</td><td class="en">I work in a shop.</td><td>Pracuję w sklepie.</td></tr>
-      <tr><td class="en">You</td><td class="en">work</td><td class="en">You work hard.</td><td>Pracujesz ciężko.</td></tr>
-      <tr><td class="en">He</td><td class="en">work<b>s</b></td><td class="en">He works in a bank.</td><td>On pracuje w banku.</td></tr>
-      <tr><td class="en">She</td><td class="en">work<b>s</b></td><td class="en">She works at home.</td><td>Ona pracuje w domu.</td></tr>
-      <tr><td class="en">It</td><td class="en">work<b>s</b></td><td class="en">It works well.</td><td>To działa dobrze.</td></tr>
-      <tr><td class="en">We</td><td class="en">work</td><td class="en">We work together.</td><td>Pracujemy razem.</td></tr>
-      <tr><td class="en">They</td><td class="en">work</td><td class="en">They work on Saturdays.</td><td>Oni pracują w soboty.</td></tr>
+      <tr><td><span class="en">I</span></td><td><span class="en">work</span></td><td><span class="en">I work in a shop.</span></td><td>Pracuję w sklepie.</td></tr>
+      <tr><td><span class="en">You</span></td><td><span class="en">work</span></td><td><span class="en">You work hard.</span></td><td>Pracujesz ciężko.</td></tr>
+      <tr><td><span class="en">He</span></td><td><span class="en">work<b>s</b></span></td><td><span class="en">He works in a bank.</span></td><td>On pracuje w banku.</td></tr>
+      <tr><td><span class="en">She</span></td><td><span class="en">work<b>s</b></span></td><td><span class="en">She works at home.</span></td><td>Ona pracuje w domu.</td></tr>
+      <tr><td><span class="en">It</span></td><td><span class="en">work<b>s</b></span></td><td><span class="en">It works well.</span></td><td>To działa dobrze.</td></tr>
+      <tr><td><span class="en">We</span></td><td><span class="en">work</span></td><td><span class="en">We work together.</span></td><td>Pracujemy razem.</td></tr>
+      <tr><td><span class="en">They</span></td><td><span class="en">work</span></td><td><span class="en">They work on Saturdays.</span></td><td>Oni pracują w soboty.</td></tr>
     </table>
 
     <h3>4. Końcówka -s w trzeciej osobie</h3>
     <table>
       <tr><th>Zasada</th><th>Przykłady</th></tr>
-      <tr><td>zwykle dodajemy <b>-s</b></td><td class="en">work → works, live → lives, play → plays</td></tr>
-      <tr><td>po <b>-s, -sh, -ch, -x, -o</b> dodajemy <b>-es</b></td><td class="en">go → goes, watch → watches, finish → finishes</td></tr>
-      <tr><td>spółgłoska + <b>y</b> zmienia się na <b>-ies</b></td><td class="en">study → studies, cry → cries</td></tr>
-      <tr><td>samogłoska + <b>y</b> zostaje, dodajemy <b>-s</b></td><td class="en">play → plays, buy → buys</td></tr>
+      <tr><td>zwykle dodajemy <b>-s</b></td><td><span class="en">work → works, live → lives, play → plays</span></td></tr>
+      <tr><td>po <b>-s, -sh, -ch, -x, -o</b> dodajemy <b>-es</b></td><td><span class="en">go → goes, watch → watches, finish → finishes</span></td></tr>
+      <tr><td>spółgłoska + <b>y</b> zmienia się na <b>-ies</b></td><td><span class="en">study → studies, cry → cries</span></td></tr>
+      <tr><td>samogłoska + <b>y</b> zostaje, dodajemy <b>-s</b></td><td><span class="en">play → plays, buy → buys</span></td></tr>
     </table>
 
     <h3>5. Przeczenie</h3>
     <p>Przed czasownikiem wstawiamy <b>do not</b> (skrót <span class="en">don't</span>) albo <b>does not</b> (skrót <span class="en">doesn't</span>).</p>
     <table>
       <tr><th>Osoba</th><th>Przeczenie</th><th>Przykład</th><th>Tłumaczenie</th></tr>
-      <tr><td class="en">I / you / we / they</td><td class="en">don't</td><td class="en">I don't work on Sundays.</td><td>Nie pracuję w niedziele.</td></tr>
-      <tr><td class="en">he / she / it</td><td class="en">doesn't</td><td class="en">She doesn't work here.</td><td>Ona tu nie pracuje.</td></tr>
+      <tr><td><span class="en">I / you / we / they</span></td><td><span class="en">don't</span></td><td><span class="en">I don't work on Sundays.</span></td><td>Nie pracuję w niedziele.</td></tr>
+      <tr><td><span class="en">he / she / it</span></td><td><span class="en">doesn't</span></td><td><span class="en">She doesn't work here.</span></td><td>Ona tu nie pracuje.</td></tr>
     </table>
     <p><b>Dlaczego po „doesn't” czasownik nie ma -s?</b> Bo końcówka -s jest już w słowie „does”. Nie może być dwa razy.</p>
     <div class="hint-box"><b>Dobrze:</b> <span class="en">She doesn't work here.</span> &nbsp; <b>Niepoprawnie:</b> <span class="en">She doesn't works here.</span></div>
@@ -70,14 +70,14 @@ window.LESSON_DATA["G1TEST"] = {
     <p>Pytanie budujemy tak: <b>Do / Does</b> + osoba + czasownik w formie podstawowej + reszta zdania.</p>
     <table>
       <tr><th>Osoba</th><th>Pytanie</th><th>Tłumaczenie</th></tr>
-      <tr><td class="en">you / we / they</td><td class="en">Do you work here?</td><td>Czy pracujesz tutaj?</td></tr>
-      <tr><td class="en">he / she / it</td><td class="en">Does she work here?</td><td>Czy ona tu pracuje?</td></tr>
+      <tr><td><span class="en">you / we / they</span></td><td><span class="en">Do you work here?</span></td><td>Czy pracujesz tutaj?</td></tr>
+      <tr><td><span class="en">he / she / it</span></td><td><span class="en">Does she work here?</span></td><td>Czy ona tu pracuje?</td></tr>
     </table>
     <p>Krótka odpowiedź ma to samo słowo, co początek pytania.</p>
     <table>
       <tr><th>Pytanie</th><th>Odpowiedź twierdząca</th><th>Odpowiedź przecząca</th></tr>
-      <tr><td class="en">Do you work here?</td><td class="en">Yes, I do.</td><td class="en">No, I don't.</td></tr>
-      <tr><td class="en">Does she work here?</td><td class="en">Yes, she does.</td><td class="en">No, she doesn't.</td></tr>
+      <tr><td><span class="en">Do you work here?</span></td><td><span class="en">Yes, I do.</span></td><td><span class="en">No, I don't.</span></td></tr>
+      <tr><td><span class="en">Does she work here?</span></td><td><span class="en">Yes, she does.</span></td><td><span class="en">No, she doesn't.</span></td></tr>
     </table>
     <div class="hint-box"><b>Dobrze:</b> <span class="en">Does he work here?</span> &nbsp; <b>Niepoprawnie:</b> <span class="en">Does he works here?</span> · <span class="en">Do he work here?</span></div>
 
@@ -85,20 +85,20 @@ window.LESSON_DATA["G1TEST"] = {
     <p>Przysłówek stoi <b>przed</b> czasownikiem głównym, ale <b>po</b> czasowniku „be”.</p>
     <table>
       <tr><th>Zdanie</th><th>Tłumaczenie</th></tr>
-      <tr><td class="en">I always get up at seven.</td><td>Zawsze wstaję o siódmej.</td></tr>
-      <tr><td class="en">She usually drinks tea.</td><td>Ona zwykle pije herbatę.</td></tr>
-      <tr><td class="en">He never eats meat.</td><td>On nigdy nie je mięsa.</td></tr>
-      <tr><td class="en">She is never late.</td><td>Ona nigdy nie jest spóźniona.</td></tr>
+      <tr><td><span class="en">I always get up at seven.</span></td><td>Zawsze wstaję o siódmej.</td></tr>
+      <tr><td><span class="en">She usually drinks tea.</span></td><td>Ona zwykle pije herbatę.</td></tr>
+      <tr><td><span class="en">He never eats meat.</span></td><td>On nigdy nie je mięsa.</td></tr>
+      <tr><td><span class="en">She is never late.</span></td><td>Ona nigdy nie jest spóźniona.</td></tr>
     </table>
     <div class="hint-box"><b>Dobrze:</b> <span class="en">I always get up early.</span> &nbsp; <b>Niepoprawnie:</b> <span class="en">I get always up early.</span></div>
 
     <h3>8. Najczęstsze błędy</h3>
     <table>
       <tr><th>Niepoprawnie</th><th>Poprawnie</th><th>Dlaczego</th></tr>
-      <tr><td class="en">She go to school.</td><td class="en">She goes to school.</td><td>„She” to trzecia osoba, więc czasownik dostaje -s.</td></tr>
-      <tr><td class="en">He don't like coffee.</td><td class="en">He doesn't like coffee.</td><td>Przy „he” mówimy „doesn't”, a nie „don't”.</td></tr>
-      <tr><td class="en">Does she likes tea?</td><td class="en">Does she like tea?</td><td>Po „does” czasownik wraca do formy podstawowej.</td></tr>
-      <tr><td class="en">I am work in a shop.</td><td class="en">I work in a shop.</td><td>Present Simple nie ma „am” przed czasownikiem.</td></tr>
+      <tr><td><span class="en">She go to school.</span></td><td><span class="en">She goes to school.</span></td><td>„She” to trzecia osoba, więc czasownik dostaje -s.</td></tr>
+      <tr><td><span class="en">He don't like coffee.</span></td><td><span class="en">He doesn't like coffee.</span></td><td>Przy „he” mówimy „doesn't”, a nie „don't”.</td></tr>
+      <tr><td><span class="en">Does she likes tea?</span></td><td><span class="en">Does she like tea?</span></td><td>Po „does” czasownik wraca do formy podstawowej.</td></tr>
+      <tr><td><span class="en">I am work in a shop.</span></td><td><span class="en">I work in a shop.</span></td><td>Present Simple nie ma „am” przed czasownikiem.</td></tr>
     </table>
 
     <h3>9. Podsumowanie</h3>
